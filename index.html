@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super shop</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sora:wght@100..800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        .font-sora {
+            font-family: 'Sora', sans-serif;
+        }
+
+        .bg-primary-color {
+            background-color: #88C057;
+        }
+    </style>
+</head>
+<body class="font-sora">
+
+    <header class="container mx-auto">
+       <!-- nav -->
+        <div class="navbar bg-base-100 w-11/12 mx-auto">
+    <!-- Mobile: Left side - Hamburger menu (visible only on mobile) -->
+    <div class="navbar-start lg:hidden">
+        <div class="dropdown">
+            <div tabindex="0" role="button" class="btn btn-ghost">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+            </div>
+            <!-- Mobile Menu Dropdown -->
+            <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-64 p-4 shadow space-y-2">
+                <li><a>Product</a></li>
+                <li><a>Service</a></li>
+                <li><a>Contact Us</a></li>
+                <div class="divider my-2"></div>
+                <li>
+                    <span><i class="fa-solid fa-magnifying-glass"></i> Search</span>
+                </li>
+                <li>
+                    <span><i class="fa-solid fa-cart-arrow-down"></i> Cart</span>
+                </li>
+                <li>
+                    <a class="btn outline outline-2 outline-[#88C057] hover:bg-[#88C057] hover:text-white w-full mt-2">Login</a>
+                </li>
+                <li>
+                    <a class="btn bg-primary-color text-white w-full">Register</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Mobile: Center - Logo (visible only on mobile) -->
+    <div class="navbar-end lg:hidden">
+        <a class="w-32">
+            <img src="./assets/logo-header.png" alt="logo">
+        </a>
+    </div>
+
+    <!-- Desktop: Left Logo (visible only on desktop) -->
+    <div class="navbar-start hidden lg:flex">
+        <a class="w-32">
+            <img src="./assets/logo-header.png" alt="logo">
+        </a>
+    </div>
+
+    <!-- Desktop: Center Menu (visible only on desktop) -->
+    <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+            <li><a>Product</a></li>
+            <li><a>Service</a></li>
+            <li><a>Contact Us</a></li>
+        </ul>
+    </div>
+
+    <!-- Desktop: Right Icons and Buttons (visible only on desktop) -->
+    <div class="navbar-end hidden lg:flex space-x-2">
+        <span>
+    <i class="fa-solid fa-magnifying-glass text-gray-700 hover:text-[#88C057] transition-colors duration-200 cursor-pointer"></i>
+</span>
+<span class="mx-2">
+    <i class="fa-solid fa-cart-arrow-down text-gray-700 hover:text-[#88C057] transition-colors duration-200 cursor-pointer"></i>
+</span>
+        <a class="btn outline bg-white outline-2 ml-5 outline-[#88C057] hover:bg-[#88C057] hover:text-white">Login</a>
+        <a class="btn bg-primary-color text-white">Register</a>
+    </div>
+
+</div>
+
+        <!-- banner section -->
+        <div class="my-16 bg-gradient-to-t from-[#EFEBE3] to-white">
+            <!-- text -->
+            <div class="text-center">
+                <h1 class="text-4xl font-bold">Freshness <span class="text-[#88C057]">You Can <br> Count </span>On, Prices You’ll Love!</h1>
+                <p class="mt-4 text-gray-500">Shop your daily essentials at unbeatable prices. From fresh produce to pantry <br> staples, we’ve got you covered every day!</p>
+            </div>
+
+            
+            <!-- image -->
+             <div class="flex justify-center mt-4"> 
+                <img class="w-150" src="./assets/hero-vegetables.png" alt="banner image">
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto w-11/12">
+        <!-- service section -->
+         <div>
+            <h2 class="font-bold text-2xl mt-10 text-[#88C057]">Services</h2>
+         </div>
+
+         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-10">
+
+            <div class="card bg-base-100 w-96 shadow-sm bg-[#EFEBE3] p-10">
+                <div class="avatar">
+                    <div class="w-24 mx-auto rounded-full bg-white p-3">
+                        <img src="./assets/service.png" />
+                    </div>
+                </div>
+                <div class="card-body items-center text-center">
+                    <h2 class="card-title">Card Title</h2>
+                    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+                </div>
+            </div>
+
+            <div class="card bg-base-100 w-96 shadow-sm bg-[#EFEBE3] p-10">
+                <div class="avatar">
+                    <div class="w-24 mx-auto rounded-full bg-white p-3">
+                        <img src="./assets/delivery.png" />
+                    </div>
+                </div>
+                <div class="card-body items-center text-center">
+                    <h2 class="card-title">Card Title</h2>
+                    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+                </div>
+            </div>
+
+            <div class="card bg-base-100 w-96 shadow-sm bg-[#EFEBE3] p-10">
+                <div class="avatar">
+                    <div class="w-24 mx-auto rounded-full bg-white p-3">
+                        <img src="./assets/healthy.png" />
+                    </div>
+                </div>
+                <div class="card-body items-center text-center">
+                    <h2 class="card-title">Card Title</h2>
+                    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+                </div>
+            </div>
+
+
+
+
+
+         </div>
+    </main>
+
+    <footer></footer>
+
+
+</body>
+</html>
